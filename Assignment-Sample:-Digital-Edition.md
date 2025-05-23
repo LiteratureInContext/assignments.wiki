@@ -14,11 +14,13 @@ Each addition to the Literature in Context project has three components: page im
 Throughout the process, you will also have opportunities to help refine the template as you learn more about the markup syntax. You’ll also be preparing for a substantial reflection essay! So I will ask you to keep an online journal/blog of your experiences--frustrations, successes, attempts, questions, ideas, and more. Each journal/blog entry should be approximately 500 words in length. You can use this space to reflect on what you have done, describe/explain what you’re doing, ask questions about what you’re doing, meditate on ways to improve what you’re doing (or the project as a whole, of course!), consider how the various sources and secondary readings/materials intersect with what you’re doing, and so on. Your journal entries should be clearly written and detailed.
 
 
+## General Steps
+
 There are several steps to creating your e-text (general steps, which will be fleshed out in class meeting/discussion)
 
 
 1. First, read about the Novels in Context project, and browse through it as it currently exists. Journal/blog entry 1.
-2. Second, research the web and read about the Text Encoding Intitiative, as well as the Brown Women Writer’s project, which is a TEI/XML database similar in some ways to Novels in Context. Journal/blog entry 2.
+2. Second, research the web and read about the Text Encoding Initiative, as well as the Brown Women Writer’s project, which is a TEI/XML database similar in some ways to Novels in Context. Journal/blog entry 2.
 3. Third, read the template I have created for The Rambler essay No. 4, by Samuel Johnson, and compare this to what you have learned about TEI-formatted XML to understand the nature of that e-text. Journal/blog entry 3.
 4. Fourth, identify a text that you want to work with and that has a first edition (or as close to a first edition. This might be a library in the WRLC, the Library of Congress, or a university further afield. You will be responsible for creating or procuring page high-quality, margin-clear page images of the excerpt you’re working with, so knowing where to find a physical copy will be essential! You can use the Internet to do this. Journal/blog entry 4
 5. Fifth, research the author and the text for basic biographical, critical, and bibliographic information. This information will be used in your e-text in various ways. See if you can find electronic versions of these texts. Journal/blog entry 5; annotated bibliography.
